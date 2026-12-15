@@ -33,8 +33,16 @@ describe("PLACEHOLDERS_RESOLVED", () => {
     expect(runGates({ site: { url: "https://example.com" } }, englishOnly).every((g) => g.problems.length === 0)).toBe(true);
   });
 
+  // TRANSLATIONS_REVIEWED is a person's sign-off, not something the code can fix: while new Spanish waits
+  // for review (content/site.ts translationsReviewed: false) it fails the production build, by design.
   it("passes on the launch content, with every other production gate (Spanish included)", () => {
-    expect(runGates(content, site)).toEqual(runGates(content, site).map(({ name }) => ({ name, problems: [] })));
+    const gates = runGates(content, site).filter(({ name }) => name !== "TRANSLATIONS_REVIEWED");
+    expect(gates).toEqual(gates.map(({ name }) => ({ name, problems: [] })));
+  });
+
+  it("TRANSLATIONS_REVIEWED on the launch content matches content/site.ts", () => {
+    const review = runGates(content, site).find(({ name }) => name === "TRANSLATIONS_REVIEWED");
+    expect(review?.problems).toHaveLength(site.translationsReviewed ? 0 : 1);
   });
 });
 

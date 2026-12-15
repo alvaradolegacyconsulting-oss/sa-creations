@@ -9,6 +9,7 @@ import { defaultLocale, type Locale } from "../content/types";
 export const routes = {
   home: { en: "/", es: "/es" },
   season: { en: "/season", es: "/es/temporada" },
+  eventPages: { en: "/event-pages", es: "/es/paginas-de-eventos" },
 } as const satisfies Record<string, Record<Locale, string>>;
 
 export type RouteKey = keyof typeof routes;

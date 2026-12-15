@@ -1,6 +1,7 @@
 // Every content export, in one object. The production gates walk all of it, so a new content file
 // only needs adding here. Relative imports only (loaded under tsx).
 import { contact } from "./contact";
+import { eventPages } from "./event-pages";
 import { gallery } from "./gallery";
 import { hero } from "./hero";
 import { headerNav, navLabels, notFound } from "./navigation";
@@ -23,6 +24,7 @@ export const content = {
   gallery,
   story,
   contact,
+  eventPages,
   shop,
   headerNav,
   navLabels,

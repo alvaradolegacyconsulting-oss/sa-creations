@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { eventPages } from "@/content/event-pages";
 import { seasonal } from "@/content/seasonal";
 import { site as siteContent, type SiteContent } from "@/content/site";
 import { defaultLocale, type Locale, type LocalizedText } from "@/content/types";
@@ -28,6 +29,7 @@ export function absoluteUrl(origin: string, path: string): string {
 const pageText: Record<RouteKey, { title?: LocalizedText; description?: LocalizedText }> = {
   home: {},
   season: seasonal.page,
+  eventPages: eventPages.page,
 };
 
 /**
