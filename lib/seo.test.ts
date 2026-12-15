@@ -78,7 +78,11 @@ describe("SEO (Organization JSON-LD)", () => {
 describe("hreflang and sitemap", () => {
   it("has no hreflang while the site is built in English only", () => {
     expect(languageAlternates("home", ["en"])).toBeUndefined();
-    expect(sitemapEntries("https://example.com", ["en"])).toEqual([{ url: "https://example.com/" }, { url: "https://example.com/season" }]);
+    expect(sitemapEntries("https://example.com", ["en"])).toEqual([
+      { url: "https://example.com/" },
+      { url: "https://example.com/season" },
+      { url: "https://example.com/event-pages" },
+    ]);
   });
 
   it("points each language at the other, with English as x-default, once Spanish is built", () => {
@@ -88,11 +92,14 @@ describe("hreflang and sitemap", () => {
   it("lists every page in both languages, each with its translation", () => {
     const home = { en: "https://example.com/", es: "https://example.com/es" };
     const season = { en: "https://example.com/season", es: "https://example.com/es/temporada" };
+    const eventPages = { en: "https://example.com/event-pages", es: "https://example.com/es/paginas-de-eventos" };
     expect(sitemapEntries("https://example.com", ["en", "es"])).toEqual([
       { url: "https://example.com/", alternates: { languages: home } },
       { url: "https://example.com/es", alternates: { languages: home } },
       { url: "https://example.com/season", alternates: { languages: season } },
       { url: "https://example.com/es/temporada", alternates: { languages: season } },
+      { url: "https://example.com/event-pages", alternates: { languages: eventPages } },
+      { url: "https://example.com/es/paginas-de-eventos", alternates: { languages: eventPages } },
     ]);
   });
 

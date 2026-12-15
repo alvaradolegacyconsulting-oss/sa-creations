@@ -42,7 +42,7 @@ export type SiteContent = {
 
 export const site: SiteContent = {
   languages: ["en", "es"],
-  // Sayra approved the Spanish (Jose, Oct 16).
+  // Sayra approved the Spanish (Jose, Oct 16). Jose approved the Event pages text, English and Spanish (Dec 14).
   translationsReviewed: true,
   url: "https://www.sacustomcreations.com",
   businessName: "S&A Creations",

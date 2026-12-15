@@ -13,7 +13,7 @@ reader as **tú** (warm and informal); tell us if you'd rather use **usted** eve
 - Text used in more than one place (for example a photo's description) is listed once; the "Where"
   column names the other places.
 
-189 pieces of text; every one has Spanish.
+249 pieces of text; every one has Spanish.
 
 ## Site-wide (titles, header, footer)
 
@@ -97,6 +97,7 @@ reader as **tú** (warm and informal); tell us if you'd rather use **usted** eve
 | `services[0].items[2]` (also `seasonal.seasons[4].occasions[1]`) | Baby showers | Baby showers |
 | `services[0].items[3]` | Birthdays | Cumpleaños |
 | `services[0].items[4]` | Special occasions | Ocasiones especiales |
+| `services[0].page.label` (also `eventPages.page.title`, `eventPages.itemLabel`) | Event pages | Páginas para eventos |
 | `services[0].cta` | Plan your event | Planea tu evento |
 | `services[0].photo.alt` (also `gallery.photos[7].alt`) | Church aisle set for a wedding, with a white runner, scattered petals and flower garlands on every pew | Pasillo de iglesia preparado para una boda, con un camino blanco, pétalos esparcidos y guirnaldas de flores en cada banca |
 | `services[0].photo.label` (also `services[1].photo.label`, `services[2].photo.label`, `services[3].photo.label`) | Real photo | Foto real |
@@ -203,9 +204,9 @@ reader as **tú** (warm and informal); tell us if you'd rather use **usted** eve
 |---|---|---|
 | `gallery.intro.eyebrow` | Recent work | Trabajos recientes |
 | `gallery.intro.heading.before` | Moments we've made | Momentos que hemos creado |
-| `gallery.tagLabels.wedding` | Wedding | Boda |
-| `gallery.tagLabels.quinceanera` | Quinceañera | Quinceañera |
-| `gallery.tagLabels.baby-shower` | Baby shower | Baby shower |
+| `gallery.tagLabels.wedding` (also `eventPages.demos[1].label`) | Wedding | Boda |
+| `gallery.tagLabels.quinceanera` (also `eventPages.demos[2].label`) | Quinceañera | Quinceañera |
+| `gallery.tagLabels.baby-shower` (also `eventPages.demos[3].label`) | Baby shower | Baby shower |
 | `gallery.tagLabels.proposal` | Proposal | Propuesta de matrimonio |
 | `gallery.tagLabels.balloon-arch` | Balloon arch | Arco de globos |
 | `gallery.tagLabels.gift-basket` | Gift basket | Canasta de regalo |
@@ -259,7 +260,7 @@ reader as **tú** (warm and informal); tell us if you'd rather use **usted** eve
 | Where | English | Español |
 |---|---|---|
 | `shop.labels.shop` | Shop | Tienda |
-| `shop.labels.quote` | Request a quote | Solicitar cotización |
+| `shop.labels.quote` (also `eventPages.button`) | Request a quote | Solicitar cotización |
 
 ## Page not found (404)
 
@@ -268,3 +269,67 @@ reader as **tú** (warm and informal); tell us if you'd rather use **usted** eve
 | `notFound.title` | Page not found | Página no encontrada |
 | `notFound.body` | That page doesn't exist. It may have moved, or the address may have a typo. | Esa página no existe. Puede que se haya movido o que la dirección tenga un error. |
 | `notFound.home` | Go to the home page | Ir a la página principal |
+
+## eventPages
+
+| Where | English | Español |
+|---|---|---|
+| `eventPages.page.description` (also `eventPages.intro`) | One link with everything your guests need: the date, the place, the schedule and your story. We set it up for you with your photos and details, in English and Spanish. | Un solo enlace con todo lo que tus invitados necesitan: la fecha, el lugar, el programa y tu historia. Nosotros la preparamos con tus fotos y detalles, en inglés y en español. |
+| `eventPages.kicker` | New from S&A Creations | Nuevo de S&A Creations |
+| `eventPages.heading` | A website for your celebration | Una página web para tu celebración |
+| `eventPages.points[0].lead` | Done for you. | Hecha para ti. |
+| `eventPages.points[0].text` | Send us your details and photos; we build it. | Envíanos tus datos y fotos y nosotros la preparamos. |
+| `eventPages.points[1].lead` | Bilingual. | Bilingüe. |
+| `eventPages.points[1].text` | Every page in English and Spanish. | Cada página en inglés y en español. |
+| `eventPages.points[2].lead` | Private. | Privada. |
+| `eventPages.points[2].text` | Not listed on Google or other search engines; only people with your link find it. | No aparece en Google ni en otros buscadores; solo la encuentra quien tenga tu enlace. |
+| `eventPages.points[3].lead` | Easy to share. | Fácil de compartir. |
+| `eventPages.points[3].text` | One link for texts, social media and invitations. | Un solo enlace para mensajes, redes sociales e invitaciones. |
+| `eventPages.demosHeading` | See a sample | Mira un ejemplo |
+| `eventPages.demosNote` | Sample pages with made-up names and stock photos. | Páginas de ejemplo con nombres inventados y fotos de stock. |
+| `eventPages.underButton` | Tell us about your event and we'll get back to you. | Cuéntanos de tu evento y te contactamos. |
+| `eventPages.demos[0].label` | Engagement | Compromiso |
+| `eventPages.demos[0].path` | /demo-engagement | /demo-engagement/es |
+| `eventPages.demos[0].screenshot.en.alt` | The top of the engagement sample page on a phone | La parte de arriba de la página de ejemplo de compromiso en un teléfono |
+| `eventPages.demos[0].screenshot.en.label` | Screenshot: engagement | Captura: engagement |
+| `eventPages.demos[0].screenshot.es.alt` | The top of the engagement sample page on a phone, in Spanish | La parte de arriba de la página de ejemplo de compromiso en un teléfono, en español |
+| `eventPages.demos[0].screenshot.es.label` | Screenshot: engagement (Spanish) | Captura: engagement (español) |
+| `eventPages.demos[1].path` | /demo-wedding | /demo-wedding/es |
+| `eventPages.demos[1].screenshot.en.alt` | The top of the wedding sample page on a phone | La parte de arriba de la página de ejemplo de boda en un teléfono |
+| `eventPages.demos[1].screenshot.en.label` | Screenshot: wedding | Captura: wedding |
+| `eventPages.demos[1].screenshot.es.alt` | The top of the wedding sample page on a phone, in Spanish | La parte de arriba de la página de ejemplo de boda en un teléfono, en español |
+| `eventPages.demos[1].screenshot.es.label` | Screenshot: wedding (Spanish) | Captura: wedding (español) |
+| `eventPages.demos[2].path` | /demo-quinceanera/en | /demo-quinceanera |
+| `eventPages.demos[2].screenshot.en.alt` | The top of the quinceañera sample page on a phone | La parte de arriba de la página de ejemplo de quinceañera en un teléfono |
+| `eventPages.demos[2].screenshot.en.label` | Screenshot: quinceanera | Captura: quinceanera |
+| `eventPages.demos[2].screenshot.es.alt` | The top of the quinceañera sample page on a phone, in Spanish | La parte de arriba de la página de ejemplo de quinceañera en un teléfono, en español |
+| `eventPages.demos[2].screenshot.es.label` | Screenshot: quinceanera (Spanish) | Captura: quinceanera (español) |
+| `eventPages.demos[3].path` | /demo-baby-shower | /demo-baby-shower/es |
+| `eventPages.demos[3].screenshot.en.alt` | The top of the baby shower sample page on a phone | La parte de arriba de la página de ejemplo de baby shower en un teléfono |
+| `eventPages.demos[3].screenshot.en.label` | Screenshot: baby-shower | Captura: baby-shower |
+| `eventPages.demos[3].screenshot.es.alt` | The top of the baby shower sample page on a phone, in Spanish | La parte de arriba de la página de ejemplo de baby shower en un teléfono, en español |
+| `eventPages.demos[3].screenshot.es.label` | Screenshot: baby-shower (Spanish) | Captura: baby-shower (español) |
+| `eventPages.demos[4].label` | Gender reveal | Revelación de género |
+| `eventPages.demos[4].path` | /demo-gender-reveal | /demo-gender-reveal/es |
+| `eventPages.demos[4].screenshot.en.alt` | The top of the gender reveal sample page on a phone | La parte de arriba de la página de ejemplo de revelación de género en un teléfono |
+| `eventPages.demos[4].screenshot.en.label` | Screenshot: gender-reveal | Captura: gender-reveal |
+| `eventPages.demos[4].screenshot.es.alt` | The top of the gender reveal sample page on a phone, in Spanish | La parte de arriba de la página de ejemplo de revelación de género en un teléfono, en español |
+| `eventPages.demos[4].screenshot.es.label` | Screenshot: gender-reveal (Spanish) | Captura: gender-reveal (español) |
+| `eventPages.demos[5].label` | Graduation | Graduación |
+| `eventPages.demos[5].path` | /demo-graduation | /demo-graduation/es |
+| `eventPages.demos[5].screenshot.en.alt` | The top of the graduation sample page on a phone | La parte de arriba de la página de ejemplo de graduación en un teléfono |
+| `eventPages.demos[5].screenshot.en.label` | Screenshot: graduation | Captura: graduation |
+| `eventPages.demos[5].screenshot.es.alt` | The top of the graduation sample page on a phone, in Spanish | La parte de arriba de la página de ejemplo de graduación en un teléfono, en español |
+| `eventPages.demos[5].screenshot.es.label` | Screenshot: graduation (Spanish) | Captura: graduation (español) |
+| `eventPages.demos[6].label` | 50th birthday | Cumpleaños 50 |
+| `eventPages.demos[6].path` | /demo-50th-birthday | /demo-50th-birthday/es |
+| `eventPages.demos[6].screenshot.en.alt` | The top of the 50th birthday sample page on a phone | La parte de arriba de la página de ejemplo de cumpleaños 50 en un teléfono |
+| `eventPages.demos[6].screenshot.en.label` | Screenshot: 50th-birthday | Captura: 50th-birthday |
+| `eventPages.demos[6].screenshot.es.alt` | The top of the 50th birthday sample page on a phone, in Spanish | La parte de arriba de la página de ejemplo de cumpleaños 50 en un teléfono, en español |
+| `eventPages.demos[6].screenshot.es.label` | Screenshot: 50th-birthday (Spanish) | Captura: 50th-birthday (español) |
+| `eventPages.demos[7].label` | Corporate event | Evento corporativo |
+| `eventPages.demos[7].path` | /demo-corporate | /demo-corporate/es |
+| `eventPages.demos[7].screenshot.en.alt` | The top of the corporate event sample page on a phone | La parte de arriba de la página de ejemplo de evento corporativo en un teléfono |
+| `eventPages.demos[7].screenshot.en.label` | Screenshot: corporate | Captura: corporate |
+| `eventPages.demos[7].screenshot.es.alt` | The top of the corporate event sample page on a phone, in Spanish | La parte de arriba de la página de ejemplo de evento corporativo en un teléfono, en español |
+| `eventPages.demos[7].screenshot.es.label` | Screenshot: corporate (Spanish) | Captura: corporate (español) |
