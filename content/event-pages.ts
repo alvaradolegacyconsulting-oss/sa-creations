@@ -1,4 +1,4 @@
-import type { LocalizedText } from "./types";
+import type { LocalizedText, Photo } from "./types";
 
 /**
  * /event-pages (and /es/paginas-de-eventos): S&A's event websites, with links to the live sample pages
@@ -22,9 +22,24 @@ export type EventPagesContent = {
   /** Where the sample pages live. */
   demosOrigin: string;
   /** One card per sample page. `path` is the page in each language on demosOrigin. */
-  demos: { id: string; label: LocalizedText; path: { en: string; es: string } }[];
+  demos: { id: string; label: LocalizedText; path: { en: string; es: string }; screenshot: { en: Photo; es: Photo } }[];
 };
 
+/** Screenshots of each sample page's first screen at phone width, from production (docs/PHOTOS.md). */
+const screenshot = (id: string, en: string, es: string): { en: Photo; es: Photo } => ({
+  en: {
+    src: `/images/event-pages/demo-${id}-en.jpg`,
+    alt: { en: `The top of the ${en} sample page on a phone`, es: `La parte de arriba de la página de ejemplo de ${es} en un teléfono` },
+    kind: "screenshot",
+    label: { en: `Screenshot: ${id}`, es: `Captura: ${id}` },
+  },
+  es: {
+    src: `/images/event-pages/demo-${id}-es.jpg`,
+    alt: { en: `The top of the ${en} sample page on a phone, in Spanish`, es: `La parte de arriba de la página de ejemplo de ${es} en un teléfono, en español` },
+    kind: "screenshot",
+    label: { en: `Screenshot: ${id} (Spanish)`, es: `Captura: ${id} (español)` },
+  },
+});
 
 export const eventPages: EventPagesContent = {
   page: {
@@ -72,42 +87,50 @@ export const eventPages: EventPagesContent = {
       id: "engagement",
       label: { en: "Engagement", es: "Compromiso" },
       path: { en: "/demo-engagement", es: "/demo-engagement/es" },
+      screenshot: screenshot("engagement", "engagement", "compromiso"),
     },
     {
       id: "wedding",
       label: { en: "Wedding", es: "Boda" },
       path: { en: "/demo-wedding", es: "/demo-wedding/es" },
+      screenshot: screenshot("wedding", "wedding", "boda"),
     },
     {
       id: "quinceanera",
       label: { en: "Quinceañera", es: "Quinceañera" },
       // The quinceañera is Spanish at its base link; English is /en.
       path: { en: "/demo-quinceanera/en", es: "/demo-quinceanera" },
+      screenshot: screenshot("quinceanera", "quinceañera", "quinceañera"),
     },
     {
       id: "baby-shower",
       label: { en: "Baby shower", es: "Baby shower" },
       path: { en: "/demo-baby-shower", es: "/demo-baby-shower/es" },
+      screenshot: screenshot("baby-shower", "baby shower", "baby shower"),
     },
     {
       id: "gender-reveal",
       label: { en: "Gender reveal", es: "Revelación de género" },
       path: { en: "/demo-gender-reveal", es: "/demo-gender-reveal/es" },
+      screenshot: screenshot("gender-reveal", "gender reveal", "revelación de género"),
     },
     {
       id: "graduation",
       label: { en: "Graduation", es: "Graduación" },
       path: { en: "/demo-graduation", es: "/demo-graduation/es" },
+      screenshot: screenshot("graduation", "graduation", "graduación"),
     },
     {
       id: "50th-birthday",
       label: { en: "50th birthday", es: "Cumpleaños 50" },
       path: { en: "/demo-50th-birthday", es: "/demo-50th-birthday/es" },
+      screenshot: screenshot("50th-birthday", "50th birthday", "cumpleaños 50"),
     },
     {
       id: "corporate",
       label: { en: "Corporate event", es: "Evento corporativo" },
       path: { en: "/demo-corporate", es: "/demo-corporate/es" },
+      screenshot: screenshot("corporate", "corporate event", "evento corporativo"),
     },
   ],
 };

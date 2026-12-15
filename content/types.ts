@@ -35,8 +35,8 @@ export type Photo = {
   src: string | null;
   /** Describes what is in the picture. A stock photo's alt never claims it is S&A's work. */
   alt: LocalizedText;
-  /** "real": S&A's own work. "stock": a licensed stand-in (seasons only). */
-  kind: "real" | "stock";
+  /** "real": S&A's own work. "stock": a licensed stand-in (seasons only). "screenshot": a picture of a page S&A made (event pages). */
+  kind: "real" | "stock" | "screenshot";
   /** Where a stock photo was licensed from (its page on the stock site). */
   sourceUrl?: string;
   /** Shown inside the placeholder box until the file arrives, e.g. "Real photo: gift basket". */

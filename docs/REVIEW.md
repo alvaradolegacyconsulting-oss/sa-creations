@@ -13,7 +13,7 @@ reader as **tú** (warm and informal); tell us if you'd rather use **usted** eve
 - Text used in more than one place (for example a photo's description) is listed once; the "Where"
   column names the other places.
 
-217 pieces of text; every one has Spanish.
+249 pieces of text; every one has Spanish.
 
 ## Site-wide (titles, header, footer)
 
@@ -290,14 +290,46 @@ reader as **tú** (warm and informal); tell us if you'd rather use **usted** eve
 | `eventPages.underButton` | Tell us about your event and we'll get back to you. | Cuéntanos de tu evento y te contactamos. |
 | `eventPages.demos[0].label` | Engagement | Compromiso |
 | `eventPages.demos[0].path` | /demo-engagement | /demo-engagement/es |
+| `eventPages.demos[0].screenshot.en.alt` | The top of the engagement sample page on a phone | La parte de arriba de la página de ejemplo de compromiso en un teléfono |
+| `eventPages.demos[0].screenshot.en.label` | Screenshot: engagement | Captura: engagement |
+| `eventPages.demos[0].screenshot.es.alt` | The top of the engagement sample page on a phone, in Spanish | La parte de arriba de la página de ejemplo de compromiso en un teléfono, en español |
+| `eventPages.demos[0].screenshot.es.label` | Screenshot: engagement (Spanish) | Captura: engagement (español) |
 | `eventPages.demos[1].path` | /demo-wedding | /demo-wedding/es |
+| `eventPages.demos[1].screenshot.en.alt` | The top of the wedding sample page on a phone | La parte de arriba de la página de ejemplo de boda en un teléfono |
+| `eventPages.demos[1].screenshot.en.label` | Screenshot: wedding | Captura: wedding |
+| `eventPages.demos[1].screenshot.es.alt` | The top of the wedding sample page on a phone, in Spanish | La parte de arriba de la página de ejemplo de boda en un teléfono, en español |
+| `eventPages.demos[1].screenshot.es.label` | Screenshot: wedding (Spanish) | Captura: wedding (español) |
 | `eventPages.demos[2].path` | /demo-quinceanera/en | /demo-quinceanera |
+| `eventPages.demos[2].screenshot.en.alt` | The top of the quinceañera sample page on a phone | La parte de arriba de la página de ejemplo de quinceañera en un teléfono |
+| `eventPages.demos[2].screenshot.en.label` | Screenshot: quinceanera | Captura: quinceanera |
+| `eventPages.demos[2].screenshot.es.alt` | The top of the quinceañera sample page on a phone, in Spanish | La parte de arriba de la página de ejemplo de quinceañera en un teléfono, en español |
+| `eventPages.demos[2].screenshot.es.label` | Screenshot: quinceanera (Spanish) | Captura: quinceanera (español) |
 | `eventPages.demos[3].path` | /demo-baby-shower | /demo-baby-shower/es |
+| `eventPages.demos[3].screenshot.en.alt` | The top of the baby shower sample page on a phone | La parte de arriba de la página de ejemplo de baby shower en un teléfono |
+| `eventPages.demos[3].screenshot.en.label` | Screenshot: baby-shower | Captura: baby-shower |
+| `eventPages.demos[3].screenshot.es.alt` | The top of the baby shower sample page on a phone, in Spanish | La parte de arriba de la página de ejemplo de baby shower en un teléfono, en español |
+| `eventPages.demos[3].screenshot.es.label` | Screenshot: baby-shower (Spanish) | Captura: baby-shower (español) |
 | `eventPages.demos[4].label` | Gender reveal | Revelación de género |
 | `eventPages.demos[4].path` | /demo-gender-reveal | /demo-gender-reveal/es |
+| `eventPages.demos[4].screenshot.en.alt` | The top of the gender reveal sample page on a phone | La parte de arriba de la página de ejemplo de revelación de género en un teléfono |
+| `eventPages.demos[4].screenshot.en.label` | Screenshot: gender-reveal | Captura: gender-reveal |
+| `eventPages.demos[4].screenshot.es.alt` | The top of the gender reveal sample page on a phone, in Spanish | La parte de arriba de la página de ejemplo de revelación de género en un teléfono, en español |
+| `eventPages.demos[4].screenshot.es.label` | Screenshot: gender-reveal (Spanish) | Captura: gender-reveal (español) |
 | `eventPages.demos[5].label` | Graduation | Graduación |
 | `eventPages.demos[5].path` | /demo-graduation | /demo-graduation/es |
+| `eventPages.demos[5].screenshot.en.alt` | The top of the graduation sample page on a phone | La parte de arriba de la página de ejemplo de graduación en un teléfono |
+| `eventPages.demos[5].screenshot.en.label` | Screenshot: graduation | Captura: graduation |
+| `eventPages.demos[5].screenshot.es.alt` | The top of the graduation sample page on a phone, in Spanish | La parte de arriba de la página de ejemplo de graduación en un teléfono, en español |
+| `eventPages.demos[5].screenshot.es.label` | Screenshot: graduation (Spanish) | Captura: graduation (español) |
 | `eventPages.demos[6].label` | 50th birthday | Cumpleaños 50 |
 | `eventPages.demos[6].path` | /demo-50th-birthday | /demo-50th-birthday/es |
+| `eventPages.demos[6].screenshot.en.alt` | The top of the 50th birthday sample page on a phone | La parte de arriba de la página de ejemplo de cumpleaños 50 en un teléfono |
+| `eventPages.demos[6].screenshot.en.label` | Screenshot: 50th-birthday | Captura: 50th-birthday |
+| `eventPages.demos[6].screenshot.es.alt` | The top of the 50th birthday sample page on a phone, in Spanish | La parte de arriba de la página de ejemplo de cumpleaños 50 en un teléfono, en español |
+| `eventPages.demos[6].screenshot.es.label` | Screenshot: 50th-birthday (Spanish) | Captura: 50th-birthday (español) |
 | `eventPages.demos[7].label` | Corporate event | Evento corporativo |
 | `eventPages.demos[7].path` | /demo-corporate | /demo-corporate/es |
+| `eventPages.demos[7].screenshot.en.alt` | The top of the corporate event sample page on a phone | La parte de arriba de la página de ejemplo de evento corporativo en un teléfono |
+| `eventPages.demos[7].screenshot.en.label` | Screenshot: corporate | Captura: corporate |
+| `eventPages.demos[7].screenshot.es.alt` | The top of the corporate event sample page on a phone, in Spanish | La parte de arriba de la página de ejemplo de evento corporativo en un teléfono, en español |
+| `eventPages.demos[7].screenshot.es.label` | Screenshot: corporate (Spanish) | Captura: corporate (español) |

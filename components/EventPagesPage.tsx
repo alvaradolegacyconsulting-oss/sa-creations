@@ -1,4 +1,5 @@
 import { PageShell } from "@/components/PageShell";
+import { PhotoFrame } from "@/components/PhotoFrame";
 import { buttonClasses } from "@/components/ButtonLink";
 import { Container, Eyebrow } from "@/components/Section";
 import { eventPages, type EventPagesContent } from "@/content/event-pages";
@@ -64,7 +65,13 @@ export function EventPagesPage({ locale, content = eventPages }: { locale: Local
                   className="group block rounded-lg focus-visible:outline-offset-4"
                   data-demo={demo.id}
                 >
-                  <span className="inline-flex items-center gap-1 text-[0.9375rem] font-semibold text-navy underline-offset-4 group-hover:underline">
+                  <PhotoFrame
+                    photo={demo.screenshot[locale]}
+                    locale={locale}
+                    sizes="(min-width: 1024px) 18rem, 50vw"
+                    className="aspect-[13/20] border border-line bg-sand shadow-sm transition-shadow group-hover:shadow-md"
+                  />
+                  <span className="mt-3 inline-flex items-center gap-1 text-[0.9375rem] font-semibold text-navy underline-offset-4 group-hover:underline">
                     {t(demo.label, locale)}
                     <span aria-hidden="true">↗</span>
                   </span>
