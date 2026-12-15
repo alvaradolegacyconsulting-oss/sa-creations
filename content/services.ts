@@ -1,3 +1,5 @@
+import type { RouteKey } from "../lib/routes";
+import { eventPages } from "./event-pages";
 import type { LocalizedText, NoPhoto, Photo, SectionIntro } from "./types";
 
 /** Also the contact form's service checkbox values and the ?service= preselect. */
@@ -8,6 +10,8 @@ export type Service = {
   title: LocalizedText;
   description: LocalizedText;
   items: LocalizedText[];
+  /** A page about one of the items, shown after them as a linked chip (Event pages on the events card). */
+  page?: { label: LocalizedText; route: RouteKey };
   /** Link to the contact form with this service checked. An arrow is added after it. */
   cta: LocalizedText;
   /** `{ kind: "none" }` renders the card without a photo, on purpose. */
@@ -34,6 +38,7 @@ export const services: Service[] = [
       { en: "Birthdays", es: "Cumpleaños" },
       { en: "Special occasions", es: "Ocasiones especiales" },
     ],
+    page: { label: eventPages.itemLabel, route: "eventPages" },
     cta: { en: "Plan your event", es: "Planea tu evento" },
     photo: {
       src: "/images/church-aisle-pew-garlands.jpg",

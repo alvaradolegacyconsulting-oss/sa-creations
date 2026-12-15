@@ -97,6 +97,7 @@ reader as **tú** (warm and informal); tell us if you'd rather use **usted** eve
 | `services[0].items[2]` (also `seasonal.seasons[4].occasions[1]`) | Baby showers | Baby showers |
 | `services[0].items[3]` | Birthdays | Cumpleaños |
 | `services[0].items[4]` | Special occasions | Ocasiones especiales |
+| `services[0].page.label` (also `eventPages.page.title`, `eventPages.itemLabel`) | Event pages | Páginas para eventos |
 | `services[0].cta` | Plan your event | Planea tu evento |
 | `services[0].photo.alt` (also `gallery.photos[7].alt`) | Church aisle set for a wedding, with a white runner, scattered petals and flower garlands on every pew | Pasillo de iglesia preparado para una boda, con un camino blanco, pétalos esparcidos y guirnaldas de flores en cada banca |
 | `services[0].photo.label` (also `services[1].photo.label`, `services[2].photo.label`, `services[3].photo.label`) | Real photo | Foto real |
@@ -273,7 +274,6 @@ reader as **tú** (warm and informal); tell us if you'd rather use **usted** eve
 
 | Where | English | Español |
 |---|---|---|
-| `eventPages.page.title` (also `eventPages.itemLabel`) | Event pages | Páginas para eventos |
 | `eventPages.page.description` (also `eventPages.intro`) | One link with everything your guests need: the date, the place, the schedule and your story. We set it up for you with your photos and details, in English and Spanish. | Un solo enlace con todo lo que tus invitados necesitan: la fecha, el lugar, el programa y tu historia. Nosotros la preparamos con tus fotos y detalles, en inglés y en español. |
 | `eventPages.kicker` | New from S&A Creations | Nuevo de S&A Creations |
 | `eventPages.heading` | A website for your celebration | Una página web para tu celebración |

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { PhotoFrame } from "@/components/PhotoFrame";
 import { Section } from "@/components/Section";
 import { ContactCta } from "@/components/ContactCta";
@@ -5,6 +6,7 @@ import { sectionIds } from "@/content/navigation";
 import { services, servicesSection } from "@/content/services";
 import { photoOrNone, type Locale } from "@/content/types";
 import { t } from "@/lib/i18n";
+import { routes } from "@/lib/routes";
 import { serviceAnchor } from "@/lib/sections";
 
 export function ServicesSection({ locale }: { locale: Locale }) {
@@ -31,6 +33,17 @@ export function ServicesSection({ locale }: { locale: Locale }) {
                       {t(item, locale)}
                     </li>
                   ))}
+                  {service.page && (
+                    <li>
+                      <Link
+                        href={routes[service.page.route][locale]}
+                        className="inline-flex items-center gap-1 rounded-full border border-copper bg-white px-3 py-1 text-[0.8125rem] font-semibold text-copper hover:bg-sand hover:text-navy"
+                      >
+                        {t(service.page.label, locale)}
+                        <span aria-hidden="true">→</span>
+                      </Link>
+                    </li>
+                  )}
                 </ul>
                 <ContactCta preselect={{ service: service.id }} locale={locale} className="mt-3">
                   {t(service.cta, locale)}
