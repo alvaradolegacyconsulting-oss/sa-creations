@@ -42,9 +42,8 @@ export type SiteContent = {
 
 export const site: SiteContent = {
   languages: ["en", "es"],
-  // Sayra approved the Spanish (Jose, Oct 16). False again for the new Event pages text (preflight 014):
-  // set back to true once Sayra (or Jose) approves it in docs/REVIEW.md. Production builds fail until then.
-  translationsReviewed: false,
+  // Sayra approved the Spanish (Jose, Oct 16). Jose approved the Event pages text, English and Spanish (Dec 14).
+  translationsReviewed: true,
   url: "https://www.sacustomcreations.com",
   businessName: "S&A Creations",
   legalName: "Alvarado Legacy Consulting, LLC",
